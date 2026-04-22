@@ -37,6 +37,13 @@
 		icon: 'ArrowsAltOutlined',
 	},
 
+	{
+		path: '/khoa-hoc',
+		name: 'Khóa học',
+		component: './KhoaHoc',
+		icon: 'BookOutlined',
+	  },
+	  
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
